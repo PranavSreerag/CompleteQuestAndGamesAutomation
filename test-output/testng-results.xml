@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-21T15:07:34 IST" name="Default suite" finished-at="2026-05-21T15:07:44 IST" duration-ms="9178">
+    <groups>
+    </groups>
+    <test started-at="2026-05-21T15:07:34 IST" name="Default test" finished-at="2026-05-21T15:07:44 IST" duration-ms="9178">
+      <class name="tests.ProfileDataDrivenTest">
+        <test-method is-config="true" signature="initialize()[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:34 IST" name="initialize" finished-at="2026-05-21T15:07:43 IST" duration-ms="8291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initialize -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="9" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[john_doe]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[John Doe]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="4" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[emilychen]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Emily Chen]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[___]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Mark]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pa]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Pa]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ScottPilgrimVsTheWorldTheMovie]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[scottpilgrimvstheworldthemovie]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[sam]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Sem]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[ScottPilgrimVsTheWorldss]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[scottpilgrimvstheworldss]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[samual*]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Samaul*]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Jackson#]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[jacksen#]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Henry%]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[henry%]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Cavil&]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[cavil&]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Peter$]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[pete$]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[pevi]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method signature="updateProfileData(java.lang.String,java.lang.String)[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="updateProfileData" data-provider="profileData" finished-at="2026-05-21T15:07:43 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[p_a_v_i]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[pavi]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProfileData -->
+        <test-method is-config="true" signature="closeTest()[pri:0, instance:tests.ProfileDataDrivenTest@510f3d34]" started-at="2026-05-21T15:07:43 IST" name="closeTest" finished-at="2026-05-21T15:07:44 IST" duration-ms="216" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeTest -->
+      </class> <!-- tests.ProfileDataDrivenTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

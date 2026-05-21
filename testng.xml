@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="QuegaAutomationSuite">
+
+    <test name="ProfileDataDrivenTesting">
+
+        <classes>
+
+            <class name="tests.ProfileDataDrivenTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
